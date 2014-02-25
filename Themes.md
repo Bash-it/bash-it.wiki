@@ -6,5 +6,6 @@ Below is a list of all of the themes (and screenshots, soon) that [bash-it][1] s
 ## Alphabetical List:
 
 * *TODO*
+* Testing Permission
 
 [1]: https://github.com/revans/bash-it/
