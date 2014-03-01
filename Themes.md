@@ -12,176 +12,176 @@ Below is a list of all of the themes (and screenshots, soon) that [bash-it][1] s
 
 *****
 
-* Bobby
+### Bobby ###
 
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/bobby-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/bobby-white.jpg)
 
 *****
 
-* Candy
+### Candy ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/candy-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/candy-white.jpg)
 
 *****
 
-* Clean
+### Clean ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/clean-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/clean-white.jpg)
 
 *****
 
-* Demula
+### Demula ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/demula-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/demula-white.jpg)
 
 *****
 
-* DOS
+### DOS ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/dos-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/dos-white.jpg)
 
 *****
 
-* DoubleTime
+### DoubleTime ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/doubletime-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/doubletime-white.jpg)
 
 *****
 
-* DoubleTime Multiline
+### DoubleTime Multiline ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/doubletime_multiline-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/doubletime_multiline-white.jpg)
 
 *****
 
-* Doubletime Multiline Python Only
+### Doubletime Multiline Python Only ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/doubletime_multiline_pyonly-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/doubletime_multiline_pyonly-white.jpg)
 
 *****
 
-* Envy
+### Envy ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/envy-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/envy-white.jpg)
 
 *****
 
-* Mr Briggs
+### Mr Briggs ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/mbriggs-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/mbriggs-white.jpg)
 
 *****
 
-* Minimal
+### Minimal ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/minimal-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/minimal-white.jpg)
 
 *****
 
-* Modern
+### Modern ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/modern-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/modern-white.jpg)
 
 *****
 
-* Modern T
+### Modern T ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/modern-t-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/modern-t-white.jpg)
 
 *****
 
-* n0Qorg
+### n0Qorg ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/n0qorg-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/n0qorg-white.jpg)
 
 *****
 
-* NWinkler
+### NWinkler ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/nwinkler-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/nwinkler-white.jpg)
 
 *****
 
-* Pete
+### Pete ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/pete-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/pete-white.jpg)
 
 *****
 
-* Powerline
+### Powerline ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/powerline-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/powerline-white.jpg)
 
 *****
 
-* Powerline Plain
+### Powerline Plain ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/powerline-plain-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/powerline-plain-white.jpg)
 
 *****
 
-* Pure
+### Pure ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/pure-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/pure-white.jpg)
 
 *****
 
-* RainbowBrite
+### RainbowBrite ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/rainbowbrite-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/rainbowbrite-white.jpg)
 
 *****
 
-* R Jorgenson
+### R Jorgenson ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/rjorgenson-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/rjorgenson-white.jpg)
 
 *****
 
-* Sexy
+### Sexy ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/sexy-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/sexy-white.jpg)
 
 *****
 
-* Simple
+### Simple ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/simple-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/simple-white.jpg)
 
 *****
 
-* SirUp
+### SirUp ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/sirup-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/sirup-white.jpg)
 
 *****
 
-* Standard
+### Standard ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/standard-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/standard-white.jpg)
 
 *****
 
-* Tonka
+### Tonka ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/tonka-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/tonka-white.jpg)
 
 *****
 
-* Tylenol
+### Tylenol ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/tylenol-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/tylenol-white.jpg)
 
 *****
 
-* Zitron
+### Zitron ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/zitron-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/zitron-white.jpg)
 
 *****
 
-* Zork
+### Zork ###
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/zork-black.jpg)
 ![](https://raw.github.com/wiki/HaloZero/bash-it/images/screenshots/zork-white.jpg)
 
