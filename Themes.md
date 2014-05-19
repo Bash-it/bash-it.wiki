@@ -67,6 +67,14 @@ Below is a list of all of the themes (and screenshots, soon) that [bash-it][1] s
 
 *****
 
+### Iterate ###
+Responsively wraps prompt based on terminal width.
+
+![](https://cloud.githubusercontent.com/assets/1319655/2923152/3a763194-d70e-11e3-9e52-3740de9bbb9b.png)
+![](https://cloud.githubusercontent.com/assets/1319655/2923143/14b8e0d2-d70e-11e3-9706-f5341fff8e5c.png)
+
+*****
+
 ### Mr Briggs ###
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/mbriggs-black.jpg)
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/mbriggs-white.jpg)
