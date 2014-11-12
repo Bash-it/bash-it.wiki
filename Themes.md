@@ -19,6 +19,12 @@ Below is a list of all of the themes (and screenshots, soon) that [bash-it][1] s
 
 *****
 
+### Brunton ###
+
+![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/brunton-black.jpg)
+
+*****
+
 ### Candy ###
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/candy-black.jpg)
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/candy-white.jpg)
