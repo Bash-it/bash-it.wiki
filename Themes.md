@@ -141,6 +141,12 @@ Responsively wraps prompt based on terminal width.
 
 *****
 
+### Powerline Naked ###
+![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/powerline-naked-black.jpg)
+![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/powerline-naked-white.jpg)
+
+*****
+
 ### Powerline Plain ###
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/powerline-plain-black.jpg)
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/powerline-plain-white.jpg)
