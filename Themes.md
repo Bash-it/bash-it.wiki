@@ -1,4 +1,4 @@
-Below is a list of all of the themes (and screenshots, soon) that [bash-it][1] ships with.
+Below is a list of all of the themes (with screenshots) that [bash-it][1] ships with.
 
 ## Enabling a Theme
 To use one of these themes in your bash-it installation, export the `BASH_IT_THEME` variable, e.g. in your `.bash_profile` (.bashrc on ubuntu/linux) script.
