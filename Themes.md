@@ -117,6 +117,12 @@ Responsively wraps prompt based on terminal width.
 
 *****
 
+### Metal ###
+![](https://raw.githubusercontent.com/jrab66/bash-it/7cc82b518d6286fc68c8477d809ce9f417501976/themes/metal/metalthemeblack.png)
+
+
+*****
+
 ### n0Qorg ###
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/n0qorg-black.jpg)
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/n0qorg-white.jpg)
