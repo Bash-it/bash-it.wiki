@@ -13,7 +13,7 @@ Example: To use the `bobby` theme, define the following in your shell:
 export BASH_IT_THEME='bobby'
 ```
 
-After making a change to the `BASH_IT_THEME` variable or to the theme itself, reload your bash-it settings by running the `reload` command.
+After making a change to the `BASH_IT_THEME` variable or to the theme itself, reload your bash-it settings by running the `bash-it reload` command.
 
 ## Alphabetical List:
 
