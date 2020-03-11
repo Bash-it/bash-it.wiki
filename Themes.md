@@ -24,6 +24,13 @@ After making a change to the `BASH_IT_THEME` variable or to the theme itself, re
 
 *****
 
+### BarbUk ###
+
+![BarbUk](https://raw.github.com/wiki/revans/bash-it/images/screenshots/BarbUk-black.png)
+![BarbUk](https://raw.github.com/wiki/revans/bash-it/images/screenshots/BarbUk-white.png)
+
+*****
+
 ### Bobby ###
 
 ![](https://raw.github.com/wiki/revans/bash-it/images/screenshots/bobby-black.jpg)
