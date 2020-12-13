@@ -1,5 +1,7 @@
 Welcome to the bash-it wiki!
 
+WARNING: The wiki is officially deprecated, use our documentation at [readthedocs](https://bash-it.readthedocs.io/en/latest) instead. 
+
 ## Table of Contents
 
 - [Themes](https://github.com/Bash-it/bash-it/wiki/Themes)
