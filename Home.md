@@ -1,6 +1,10 @@
 Welcome to the bash-it wiki!
 
-WARNING: The wiki is officially deprecated, use our documentation at [readthedocs](https://bash-it.readthedocs.io/en/latest) instead. 
+**********************************
+WARNING: 
+The wiki is officially deprecated!  
+Use our documentation at [readthedocs](https://bash-it.readthedocs.io/en/latest) instead. 
+*********************************
 
 ## Table of Contents
 
